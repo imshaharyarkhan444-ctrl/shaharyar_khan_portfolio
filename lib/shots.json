@@ -1,0 +1,116 @@
+{
+  "clinic": [
+    {
+      "src": "/images/software/clinic/billing.webp",
+      "label": "Billing"
+    },
+    {
+      "src": "/images/software/clinic/entry.webp",
+      "label": "Entry"
+    },
+    {
+      "src": "/images/software/clinic/medicines.webp",
+      "label": "Medicines"
+    },
+    {
+      "src": "/images/software/clinic/pharmacy.webp",
+      "label": "Pharmacy"
+    },
+    {
+      "src": "/images/software/clinic/reception.webp",
+      "label": "Reception"
+    },
+    {
+      "src": "/images/software/clinic/records.webp",
+      "label": "Records"
+    },
+    {
+      "src": "/images/software/clinic/sales.webp",
+      "label": "Sales"
+    },
+    {
+      "src": "/images/software/clinic/slips.webp",
+      "label": "Slips"
+    }
+  ],
+  "ems": [
+    {
+      "src": "/images/software/ems/admin-dashboard.webp",
+      "label": "Admin dashboard"
+    },
+    {
+      "src": "/images/software/ems/analytics.webp",
+      "label": "Analytics"
+    },
+    {
+      "src": "/images/software/ems/attendance.webp",
+      "label": "Attendance"
+    },
+    {
+      "src": "/images/software/ems/audit-log.webp",
+      "label": "Audit log"
+    },
+    {
+      "src": "/images/software/ems/branding.webp",
+      "label": "Branding"
+    },
+    {
+      "src": "/images/software/ems/dashboard.webp",
+      "label": "Dashboard"
+    },
+    {
+      "src": "/images/software/ems/employees.webp",
+      "label": "Employees"
+    },
+    {
+      "src": "/images/software/ems/org-chart.webp",
+      "label": "Org chart"
+    },
+    {
+      "src": "/images/software/ems/payroll.webp",
+      "label": "Payroll"
+    }
+  ],
+  "fruit-erp": [
+    {
+      "src": "/images/software/fruit-erp/00_hero_overview.png",
+      "label": "Overview"
+    },
+    {
+      "src": "/images/software/fruit-erp/01_login.png",
+      "label": "Login"
+    },
+    {
+      "src": "/images/software/fruit-erp/02_dashboard.png",
+      "label": "Dashboard"
+    },
+    {
+      "src": "/images/software/fruit-erp/03_fruit_master.png",
+      "label": "Fruit master"
+    },
+    {
+      "src": "/images/software/fruit-erp/04_customer_master.png",
+      "label": "Customer master"
+    },
+    {
+      "src": "/images/software/fruit-erp/05_daily_entry.png",
+      "label": "Daily entry"
+    },
+    {
+      "src": "/images/software/fruit-erp/06_customer_ledger.png",
+      "label": "Customer ledger"
+    },
+    {
+      "src": "/images/software/fruit-erp/07_wasooli.png",
+      "label": "Recovery (Wasooli)"
+    },
+    {
+      "src": "/images/software/fruit-erp/08_daily_sheet_urdu.png",
+      "label": "Daily recovery sheet (Urdu)"
+    },
+    {
+      "src": "/images/software/fruit-erp/09_urdu_bill.png",
+      "label": "Printable Urdu bill"
+    }
+  ]
+}
